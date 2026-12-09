@@ -21,5 +21,5 @@
 
 #### 기술
 
-**주로 쓰는 것** — Unity, C#, UniTask, R3, Addressables, MessagePack
+**주로 쓰는 것** — Unity, C#, UniTask, R3, Addressables, MessagePack<br>
 **협업** — Git 브랜치 전략, MR/PR 리뷰 문화, 코딩 규약 문서화, AI 협업 팀 규약(CLAUDE.md, rules)
